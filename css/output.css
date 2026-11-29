@@ -372,6 +372,7 @@
     border-width: 1px;
     border-color: var(--color-borda);
     padding: calc(var(--spacing) * 2);
+    @apply rounded border border-borda-campo p-2;
   }
   .botoes-filtro {
     display: flex;

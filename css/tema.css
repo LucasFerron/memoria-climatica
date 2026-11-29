@@ -3,8 +3,9 @@
   --color-fundo: #f8fafc;           /* Off-white suave */
   --color-cinza: #f1f5f9;           /* Cinza claro (.fundo-cinza) */
   --color-borda: #cbd5e1;           /* Borda neutra suave */
+  --color-borda-campo: #64748b;     /* Cinza médio para campos de formulário */
   --color-texto: #1e293b;           /* Cinza escuro para boa leitura */
-  --color-principal: #0284c7;       /* Azul céu para ações/destaques */
+  --color-principal: #0369a1;       /* Azul céu para ações/destaques */
 
   /* Tons pastéis de apoio (enchente, vegetação/ODS 13 e solo/seca) */
   --color-azul-pastel: #e0f2fe;
