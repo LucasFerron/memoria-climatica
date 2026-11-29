@@ -5,4 +5,10 @@
   .citacao {
     @apply border-l-4 border-principal bg-cinza p-4 italic;
   }
+  .texto ul {
+    @apply list-disc space-y-2 pl-6;
+  }
+  .texto a {
+    @apply text-azul-escuro underline;
+  }
 }
